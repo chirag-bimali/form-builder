@@ -1,0 +1,10 @@
+# Local assistant configuration and credentials
+.claude/
+
+# Generated knowledge-graph artifacts
+graphify-out/
+
+# Local environment files
+.env
+.env.*
+!.env.example
